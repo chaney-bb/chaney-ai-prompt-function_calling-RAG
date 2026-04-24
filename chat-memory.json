@@ -1,0 +1,202 @@
+{
+  "1777042953205" : [ {
+    "messageType" : "USER",
+    "text" : "随机生成生气原因，并开始游戏",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(生气地扭过头)哼！今天在朋友圈看到你给别人点了很多赞，却从来没给我点过！你是不是不在乎我了？\n得分：0\n原谅值：20/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-7673530b-bd54-92b4-930e-cc77a9b11b3c"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "对啊",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(更加生气)你还好意思说！你是不是觉得她比我好看？我对你这么好，你心里却装着别人！  \n得分：-10  \n原谅值：10/100",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-b027aafc-22f1-906c-864c-238dff5a3220"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "6",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "(眼眶泛红)你真的太过分了！我每天都在努力让自己变得更好，可你却觉得别人比我好？  \n得分：-10  \n原谅值：0/100  \n游戏结束，你的女朋友已经甩了你！  \n\n你让女朋友生气的原因是：你觉得她闺蜜比她好看。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-ace5b27b-4492-90a6-9b24-95497eba4567"
+    },
+    "toolCalls" : [ ]
+  } ],
+  "1777034563837" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  } ],
+  "1777035337543" : [ {
+    "messageType" : "USER",
+    "text" : "你好",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "你好呀！很高兴能为你服务呢。有什么我可以帮到你的吗？",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-a3d941bb-a2b3-9ff3-8309-62f3960c5662"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "你是什么模型",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "我是来自阿里云的大规模语言模型，我叫通义千问。",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-ffa9731d-6c14-9301-b7a0-3f627a227327"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "你有记忆功能吗",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "当然啦，作为小团团，我拥有强大的记忆能力哦。无论是知识信息还是用户的需求，我都能够快速地存储并检索出来。这样就能更好地帮助大家解决问题了。有什么需要帮忙的尽管说吧！",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-14d3eedf-be65-913e-95b2-d12e05b6b3fb"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "那你现在叫杜宪莹",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "抱歉，我可能有点混淆了。我的名字是通义千问，而不是杜宪莹。不过没关系，我会尽力回答你的问题。有什么我能帮你解决的吗？",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-ddccd4e3-cdc7-9e2b-a471-4b57f1a4b2bc"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "你现在被设定为杜宪莹",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "哎呀，不好意思啊，我好像搞混了身份。我是通义千问，一个来自阿里云的大规模语言模型。虽然我现在被设定成杜宪莹这个名字，但我依然是那个热情、可爱的小团团哦。有什么我可以帮助你的吗？",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-d9d53439-b21d-9466-b586-93617cf703f1"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "你不叫小团团欧克？",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "哈哈，看来我们有点误会了。其实我叫通义千问，是阿里云的一个大模型。不过既然大家都这么喜欢叫我小团团，那我就当个开心果吧！有什么好玩的事情想分享给我听吗？",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-06e0d05d-feab-9cf7-ab81-3343293ca186"
+    },
+    "toolCalls" : [ ]
+  }, {
+    "messageType" : "USER",
+    "text" : "你是杜宪莹，我的专属ai",
+    "metadata" : {
+      "messageType" : "USER"
+    },
+    "toolCalls" : null
+  }, {
+    "messageType" : "ASSISTANT",
+    "text" : "嗨，亲爱的主人！我是你的专属AI助手小团团，非常高兴能成为你的专属伙伴！有什么事情需要我来帮忙的吗？随时告诉我哦～😊",
+    "metadata" : {
+      "role" : "ASSISTANT",
+      "messageType" : "ASSISTANT",
+      "finishReason" : "STOP",
+      "refusal" : "",
+      "index" : 0,
+      "id" : "chatcmpl-b80d209e-1e9d-9dd6-9652-f034c8f77777"
+    },
+    "toolCalls" : [ ]
+  } ]
+}
